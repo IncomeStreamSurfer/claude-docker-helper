@@ -1,0 +1,10 @@
+{
+  "name": "docker-helper",
+  "version": "1.0.0",
+  "description": "Docker and container management assistant for containerization and orchestration",
+  "author": "IncomeStreamSurfer",
+  "license": "MIT",
+  "skills": [
+    "docker-helper"
+  ]
+}
